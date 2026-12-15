@@ -1,0 +1,13 @@
+model,metric,n,mean_difference,sample_SD_ddof1,interpretation
+encoder,macro_f1,3,0.007956300653390183,0.01200143566674785,paired initialization seeds; no independent-capture CI or significance claim
+encoder,macro_average_precision,3,0.009830787957138987,0.003925989939916173,paired initialization seeds; no independent-capture CI or significance claim
+encoder,accuracy,3,0.0005162043681737893,0.00041918438846137344,paired initialization seeds; no independent-capture CI or significance claim
+encoder,normal_false_positive_rate,3,-0.0005831479519247522,0.0008898231514266354,paired initialization seeds; no independent-capture CI or significance claim
+flowtransformer,macro_f1,3,-0.00805655581042856,0.02454852791505422,paired initialization seeds; no independent-capture CI or significance claim
+flowtransformer,macro_average_precision,3,-0.020295158739101964,0.028667804885242492,paired initialization seeds; no independent-capture CI or significance claim
+flowtransformer,accuracy,3,-0.000567398189810886,0.0029652976862716983,paired initialization seeds; no independent-capture CI or significance claim
+flowtransformer,normal_false_positive_rate,3,0.0011192464668192126,0.0012706069934787382,paired initialization seeds; no independent-capture CI or significance claim
+rf,macro_f1,3,0.03794944508224161,0.0045433195689866005,paired initialization seeds; no independent-capture CI or significance claim
+rf,macro_average_precision,3,0.029217580471723736,0.002954234038089215,paired initialization seeds; no independent-capture CI or significance claim
+rf,accuracy,3,0.006580234431136052,9.310237891455284e-05,paired initialization seeds; no independent-capture CI or significance claim
+rf,normal_false_positive_rate,3,-0.007482185824070889,6.798083618503239e-05,paired initialization seeds; no independent-capture CI or significance claim

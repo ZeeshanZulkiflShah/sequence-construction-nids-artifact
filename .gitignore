@@ -15,3 +15,7 @@ wandb/
 *.npy
 *.npz
 *.parquet
+
+# Reviewed aggregate-only IEEE Access R1 overlay
+!revision_r1/data/
+!revision_r1/data/**

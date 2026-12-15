@@ -1,0 +1,86 @@
+[
+  {
+    "family": "modernbert",
+    "seed": 0,
+    "base_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "class_order": [
+      "botnet_c2",
+      "web_attack",
+      "dos",
+      "bruteforce",
+      "scan_recon",
+      "other_attack",
+      "benign"
+    ]
+  },
+  {
+    "family": "modernbert",
+    "seed": 1,
+    "base_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "class_order": [
+      "botnet_c2",
+      "web_attack",
+      "dos",
+      "bruteforce",
+      "scan_recon",
+      "other_attack",
+      "benign"
+    ]
+  },
+  {
+    "family": "modernbert",
+    "seed": 2,
+    "base_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "class_order": [
+      "botnet_c2",
+      "web_attack",
+      "dos",
+      "bruteforce",
+      "scan_recon",
+      "other_attack",
+      "benign"
+    ]
+  },
+  {
+    "family": "qwen",
+    "seed": 0,
+    "base_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "class_order": [
+      "botnet_c2",
+      "web_attack",
+      "dos",
+      "bruteforce",
+      "scan_recon",
+      "other_attack",
+      "benign"
+    ]
+  },
+  {
+    "family": "qwen",
+    "seed": 1,
+    "base_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "class_order": [
+      "botnet_c2",
+      "web_attack",
+      "dos",
+      "bruteforce",
+      "scan_recon",
+      "other_attack",
+      "benign"
+    ]
+  },
+  {
+    "family": "qwen",
+    "seed": 2,
+    "base_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "class_order": [
+      "botnet_c2",
+      "web_attack",
+      "dos",
+      "bruteforce",
+      "scan_recon",
+      "other_attack",
+      "benign"
+    ]
+  }
+]

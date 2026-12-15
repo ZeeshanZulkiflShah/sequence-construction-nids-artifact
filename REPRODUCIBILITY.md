@@ -1,3 +1,19 @@
+# IEEE Access R1 reproducibility
+
+Start with [the final source map](docs/IEEE_ACCESS_R1_SOURCE_MAP.md), [the reviewed overlay](revision_r1/README.md), and [implementation availability](docs/IEEE_ACCESS_R1_IMPLEMENTATION.md).
+
+Read-only release verification:
+
+```bash
+python revision_r1/verify_revision.py
+python scripts/verification/verify_ieee_access_r1.py
+python scripts/verification/verify_manifest_integrity.py
+```
+
+The sections below retain the earlier artifact's recipes and optional synthetic interfaces. They were not executed for this release, and their earlier figure numbering is preserved in the frozen arXiv tag.
+
+---
+
 # Reproducibility
 
 This repository supports result verification, local smoke tests, and documented recipes for experiments that require external data or model assets.

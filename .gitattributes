@@ -1,0 +1,4 @@
+# Preserve reviewed scientific CSV bytes, including CRLF line endings.
+*.csv -text whitespace=cr-at-eol
+*.pdf -text
+*.png -text

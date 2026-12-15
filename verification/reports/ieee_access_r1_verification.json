@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "file_count": 257,
+  "overlay_file_count": 63,
+  "paper_map_rows": 42,
+  "figures": 7,
+  "tables": 12,
+  "supplementary_tables": 23,
+  "supplied_numerical_verifier": "PASS: six transfer references, all pretrained run aggregates and file checksums.",
+  "transfer_identity_and_tie_checks": "PASS",
+  "privacy_and_excluded_file_checks": "PASS",
+  "python_checks": "syntax only; no scientific module imported or executed",
+  "qualifications": [
+    "Figure 2 uses the reviewed supplied PDF; no separate numeric source CSV was supplied.",
+    "Historical H100 precision and TF32 are unrecorded.",
+    "Full replay requires external data/model assets and private orchestration; scientific components and aggregates are included."
+  ],
+  "failures": []
+}

@@ -1,0 +1,43 @@
+\begin{table}[t]
+\centering
+\caption{Class composition of MQCIDS before window construction. Counts are prepared flow records; the scored window supports are given in Supplementary Table~S5.}
+\label{tab:prepared_splits}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Class & Training & Validation & Test \\
+\midrule
+Benign & 12,553,358 & 1,576,948 & 1,573,152 \\
+Botnet C2 & 2,358,815 & 294,869 & 294,687 \\
+Web attack & 10,703 & 1,337 & 1,389 \\
+DoS & 2,397,839 & 310,196 & 306,025 \\
+Brute force & 946,993 & 120,525 & 117,401 \\
+Scan/recon. & 1,236,485 & 158,177 & 154,701 \\
+Other attack & 5,818,163 & 723,860 & 727,573 \\
+\midrule
+Total & 25,322,356 & 3,185,912 & 3,174,928 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\caption{Evaluated populations, inputs and training settings. Counts are training/validation/test prediction targets, not the number of repeated context positions. All stochastic summaries use three runs. The different tasks retain their stated target and class set.}
+\label{tab:implementation_summary}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.23\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Study & Targets per split & Representation and target & Training settings \\
+\midrule
+MQCIDS shallow windows & 36,011 / 4,615 / 4,472 & 47 declared fields; 512 field tokens; $k/s=32/16$; priority window label & AdamW; unweighted cross-entropy; shuffled batch 128; 20 epochs; learning rate $10^{-4}$; dropout 0.1; weight decay 0.01. \\
+MQCIDS pretrained windows & 769,159 / 87,412 / 86,932 & 512 subwords from a 32-flow window prefix; final-flow label; seven classes & Full fine-tuning; unweighted cross-entropy; AdamW, $2\times10^{-5}$; one epoch; effective batch 12 (ModernBERT), 32 (Qwen). \\
+Matched native UNSW & 1,020,487 / 487,815 / 546,941 & 29 fields; focal target with up to 15 earlier flows; ten classes & Chronological split; serialized encoder $(128,4,4)$; FlowTransformer and RF use the same focal targets and histories. \\
+Native-label UNSW & 1,892,972 / 235,421 / 237,031 & 48 field tokens per flow; ten native classes & Encoder $(256,2,4)$; unweighted cross-entropy; AdamW, $10^{-4}$; batch 128; 20 epochs; validation Macro-F1 selection. \\
+Native-label CICIDS & 16,095,990 / 2,009,290 / 2,010,249 & 51 field tokens per flow; fifteen native classes & Same encoder and optimization as native-label UNSW; numerical bins and vocabulary fitted on training records. \\
+Chronological pretrained & 900,000 / 134,340 / 30,000 & 37 fields per record; complete focal flow plus earlier context; seven outputs & Full fine-tuning; unweighted cross-entropy; AdamW, $2\times10^{-5}$; effective batch 32; three epochs; source-balanced validation Macro-F1 selection. \\
+\bottomrule
+\end{tabularx}
+\end{table*}

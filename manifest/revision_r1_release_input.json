@@ -1,0 +1,9 @@
+{
+  "staging_zip_name": "GitHub_Artifact_R1_Staging_20261215.zip",
+  "staging_zip_sha256": "7ca5ec86bf88280e431d1c7e36deab95097120b1a37707c00efa2130c24f9265",
+  "staging_zip_crc": "PASS",
+  "overlay_files": 63,
+  "overlay_modified": false,
+  "old_tag": "arxiv-v1-artifact",
+  "old_tag_commit": "a81485152b2bd1353eccb8cec0c560680075f945"
+}

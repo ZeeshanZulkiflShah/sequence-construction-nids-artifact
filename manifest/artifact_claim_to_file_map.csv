@@ -1,70 +1,102 @@
 paper_claim_or_item,artifact_file,evidence_type,status,notes
-Figure 1,figures/paper/fig01_pipeline.pdf,paper figure PDF,included,paper figure
-Figure 1 preview,figures/paper/fig01_pipeline.png,PNG preview,included,preview image
-Figure 2,figures/paper/fig02_temporalization.pdf,paper figure PDF,included,paper figure
-Figure 2 preview,figures/paper/fig02_temporalization.png,PNG preview,included,preview image
-Figure 2 evidence,evidence/locked_sources/temporalization/temporalization_values.csv,evidence CSV,included,CSV evidence
-Figure 3,figures/paper/fig03_capacity_heatmap.pdf,paper figure PDF,included,paper figure
-Figure 3 preview,figures/paper/fig03_capacity_heatmap.png,PNG preview,included,preview image
-Figure 3 evidence,evidence/locked_sources/capacity/capacity_ablation_meanstd.csv,evidence CSV,included,CSV evidence
-Figure 4,figures/paper/fig04_head_ablation.pdf,paper figure PDF,included,paper figure
-Figure 4 preview,figures/paper/fig04_head_ablation.png,PNG preview,included,preview image
-Figure 4 evidence,evidence/locked_sources/head_ablation/head_ablation_meanstd.csv,evidence CSV,included,CSV evidence
-Figure 5,figures/paper/fig05_shallow_vs_llm.pdf,paper figure PDF,included,paper figure
-Figure 5 preview,figures/paper/fig05_shallow_vs_llm.png,PNG preview,included,preview image
-Figure 5 evidence,evidence/locked_sources/llm_comparison/shallow_vs_llm_comparison.csv,evidence CSV,included,CSV evidence
-Figure 6,figures/paper/fig06_context_efficiency.pdf,paper figure PDF,included,paper figure
-Figure 6 preview,figures/paper/fig06_context_efficiency.png,PNG preview,included,preview image
-Figure 6 evidence,evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv,evidence CSV,included,CSV evidence
-Figure 7,figures/paper/fig07_efficiency_frontier.pdf,paper figure PDF,included,paper figure
-Figure 7 preview,figures/paper/fig07_efficiency_frontier.png,PNG preview,included,preview image
-Figure 7 evidence,evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv,evidence CSV,included,CSV evidence
-Figure 8,figures/paper/fig08_per_dataset_validation.pdf,paper figure PDF,included,paper figure
-Figure 8 preview,figures/paper/fig08_per_dataset_validation.png,PNG preview,included,preview image
-Figure 8 evidence,evidence/locked_sources/per_dataset_validation/per_dataset_validation.csv,evidence CSV,included,CSV evidence
-Supplementary context-length ablation figure,figures/supplementary/modernbert_context_ablation.pdf,supplementary figure PDF,included,supplementary ablation figure
-Supplementary context-length ablation preview,figures/supplementary/modernbert_context_ablation.png,PNG preview,included,supplementary preview image
-Supplementary context-length ablation evidence,evidence/locked_sources/context_length/modernbert_context_ablation.csv,evidence CSV,included,supplementary CSV evidence
-Supplementary pretraining ablation figure,figures/supplementary/llm_pretraining_ablation.pdf,supplementary figure PDF,included,supplementary ablation figure
-Supplementary pretraining ablation preview,figures/supplementary/llm_pretraining_ablation.png,PNG preview,included,supplementary preview image
-Supplementary pretraining ablation evidence,evidence/locked_sources/llm_comparison/llm_pretraining_meanstd.csv,evidence CSV,included,supplementary CSV evidence
-Supplementary encoder-decoder comparison figure,figures/supplementary/encoder_decoder_comparison.pdf,supplementary figure PDF,included,supplementary ablation figure
-Supplementary encoder-decoder comparison preview,figures/supplementary/encoder_decoder_comparison.png,PNG preview,included,supplementary preview image
-Supplementary encoder-decoder comparison evidence,evidence/locked_sources/llm_comparison/encoder_decoder_comparison.csv,evidence CSV,included,supplementary CSV evidence
-Complete feature mapping,docs/feature_specification.csv,feature mapping CSV,included,repository file
-Complete feature mapping notes,docs/feature_specification.md,documentation,included,repository file
-Excluded identifier fields,docs/excluded_identifier_fields.csv,identifier exclusion CSV,included,repository file
-Schema harmonization rules,docs/schema_harmonization.md,documentation,included,repository file
-Label harmonization rules,docs/label_harmonization.csv,label mapping CSV,included,repository file
-Label harmonization notes,docs/label_harmonization.md,documentation,included,repository file
-Reference harmonization script,scripts/data_preparation/harmonize_schema.py,reference script,included,repository file
-Feature and label mapping verifier,scripts/data_preparation/verify_feature_and_label_mappings.py,verification script,included,repository file
-RQ1 representation ablation source,evidence/locked_sources/representation/representation_ablation.csv,evidence CSV,included,repository file
-Shallow capacity parameter audit,evidence/locked_sources/capacity/shallow_capacity_parameter_audit.csv,derived evidence CSV,included,parameter-count audit derived from locked capacity source and model metadata
-Deployment benchmark,evidence/deployment/deployment_benchmark_summary.csv,evidence CSV,included,repository file
-Source-to-canonical feature mapping,docs/source_feature_mapping.csv,feature mapping CSV,included,repository file
-Harmonization self-test output,outputs/harmonize_schema_self_test.json,verification output,included,repository file
-Harmonization source summary,outputs/harmonization_source_summary.json,verification output,included,repository file
-Supplementary appendix,docs/supplementary/README.md,supplementary documentation,included,supplementary appendix index
-Table I structural preservation,evidence/locked_sources/structural_preservation/structural_preservation_paper_table.csv,paper table CSV,included,Dataset-level structural-preservation table using emittable related-flow pairs.
-Table I structural preservation LaTeX,evidence/locked_sources/structural_preservation/structural_preservation_paper_table.tex,paper table LaTeX,included,LaTeX source for the structural-preservation table.
-Structural preservation full summary,evidence/locked_sources/structural_preservation/structural_preservation_summary.csv,full evidence CSV,included,Full structural-preservation metrics for sensitivity settings.
-Structural preservation sanity checks,evidence/locked_sources/structural_preservation/structural_preservation_sanity.json,sanity JSON,included,Sanity metadata and short-session caveat for structural-preservation diagnostics.
-Structural preservation interpretation notes,evidence/locked_sources/structural_preservation/README.md,documentation,included,Interpretation notes for the structural-preservation evidence.
-Structural preservation recipe,scripts/verification/compute_structural_preservation_recipe.py,reference calculation script,included,Input-driven recipe documenting metric computation logic using repository-relative paths.
-Table V / RQ5 cross-dataset generalization,evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_paper_table.csv,paper table CSV,included,CSV source for the RQ5 cross-dataset generalization table.
-Table V / RQ5 cross-dataset generalization LaTeX,evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_paper_table.tex,paper table LaTeX,included,Compact LaTeX source for the RQ5 table.
-RQ5 cross-dataset preserved input,evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_raw.csv,source CSV,included,Preserved cross-dataset input table.
-RQ5 cross-dataset interpretation notes,evidence/locked_sources/rq5_cross_dataset/README.md,documentation,included,Interpretation notes for the RQ5 cross-dataset evidence.
-Table V / RQ5 signed-rank trend diagnostics,evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_statistics.json,statistics JSON,included,Exact paired signed-rank statistics for RQ5 Macro-F1 and TRG deltas.
-Section III-E matched streaming temporalization microbenchmark,evidence/locked_sources/temporalization_streaming/streaming_temporalization_comparison.csv,evidence CSV,included,Paper-aligned aggregate comparison for matched streaming window construction.
-Section III-E matched streaming temporalization raw repetitions,evidence/locked_sources/temporalization_streaming/streaming_temporalization_raw_runs.csv,evidence CSV,included,Measured repetitions used to recompute medians and ratios.
-Section III-E matched streaming temporalization summary,evidence/locked_sources/temporalization_streaming/streaming_temporalization_summary.csv,evidence CSV,included,Median and IQR summary by method.
-Section III-E matched streaming temporalization correctness,evidence/locked_sources/temporalization_streaming/streaming_temporalization_correctness.json,correctness JSON,included,PASS/FAIL correctness summary for the benchmark.
-Section III-E matched streaming temporalization environment,evidence/locked_sources/temporalization_streaming/streaming_temporalization_environment.json,environment JSON,included,Sanitized benchmark environment summary.
-Section III-E matched streaming temporalization notes,evidence/locked_sources/temporalization_streaming/README.md,documentation,included,Benchmark method and interpretation notes.
-Section III-E matched streaming temporalization helper,scripts/verification/benchmark_temporalization_streaming.py,benchmark helper script,included,Generic script with synthetic self-test; accepts a compatible input path.
-Section III-E matched streaming temporalization verifier,scripts/verification/verify_streaming_temporalization_benchmark.py,verification script,included,Recomputes paper-aligned ranges from packaged evidence.
-Section III-E matched streaming temporalization supplement,docs/supplementary/11_streaming_temporalization_benchmark.md,supplementary documentation,included,Supplementary description of the benchmark.
-Supplementary robustness and sensitivity summary,evidence/robustness_sensitivity/robustness_sensitivity_summary.csv,supplementary evidence CSV,included,Metric-specific repeated-seed and window-size summaries.
-Supplementary robustness and sensitivity verifier,scripts/verification/verify_robustness_sensitivity.py,verification script,included,Checks summary rows against their packaged source tables.
+Figure 1,revision_r1/figures/fig01_pipeline_rendered.pdf,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 1,scripts/build_windows.py,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 1,src_artifact/temporalization.py,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 2,revision_r1/figures/fig_context_label_agreement.pdf,Paper figure; populations remain task-specific,included,Reviewed author-supplied PDF evidence; no separate numeric source CSV supplied; label-agreement diagnostics not recomputed
+Figure 3,revision_r1/figures/fig_capacity_heatmap_v2-crop.pdf,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 3,evidence/locked_sources/capacity/capacity_ablation_meanstd.csv,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 3,revision_r1/figures/capacity_seed_intervals.pdf,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 3,evidence/seed_level/capacity_ablation_seed_results.csv,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 4,revision_r1/figures/fig_llm_vs_shallow_main_v4.pdf,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 4,revision_r1/data/original_pretrained_seed_mean_sample_sd.csv,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 4,evidence/locked_sources/llm_comparison/shallow_vs_llm_comparison.csv,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 5,revision_r1/figures/fig06_context_tradeoff_label_fixed.pdf,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 5,evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 5,evidence/locked_sources/reproduction_inputs/section7_7_shallow_context_manifest.csv,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 5,evidence/locked_sources/reproduction_inputs/section7_7_llm_context_manifest.csv,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 6,revision_r1/figures/fig07_pareto_tradeoff_label_fixed.pdf,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 6,evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 6,evidence/locked_sources/reproduction_inputs/section7_7_shallow_context_manifest.csv,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 6,evidence/locked_sources/reproduction_inputs/section7_7_llm_context_manifest.csv,Paper figure; populations remain task-specific,included,Final supplied PDF uses windows/s; recorded window throughput is distinct from processed flow-record throughput
+Figure 7,revision_r1/figures/fig08_task_specific_checks.pdf,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Figure 7,revision_r1/data/native_single_flow/PLOT_READY_TEST.csv,Paper figure; populations remain task-specific,included,Supplied PDF is authoritative; filenames retain historical figure numbers
+Table 1,revision_r1/paper_tables/related_work_table.tex,Related-work comparison,included,
+Table 2,revision_r1/paper_tables/framework.tex,"Structural diagnostic, k32/s16",included,
+Table 2,evidence/locked_sources/structural_preservation/structural_preservation_paper_table.csv,"Structural diagnostic, k32/s16",included,
+Table 3,revision_r1/paper_tables/framework.tex,Structural diagnostic,included,
+Table 3,evidence/locked_sources/structural_preservation/structural_preservation_summary.csv,Structural diagnostic,included,
+Table 4,revision_r1/paper_tables/framework.tex,Window construction on fixed streams,included,
+Table 4,evidence/locked_sources/temporalization_streaming/streaming_temporalization_raw_runs.csv,Window construction on fixed streams,included,
+Table 4,evidence/locked_sources/temporalization_streaming/streaming_temporalization_correctness.json,Window construction on fixed streams,included,
+Table 5,revision_r1/paper_tables/evaluation.tex,Prepared individual flows,included,
+Table 5,revision_r1/Supplementary_Material.pdf#page=1,Prepared individual flows,included,
+Table 6,revision_r1/paper_tables/evaluation.tex,Multiple tasks with distinct target units,included,
+Table 6,revision_r1/Supplementary_Material.pdf,Multiple tasks with distinct target units,included,
+Table 7,revision_r1/paper_tables/ranalysis.tex,"Common native focal flows, ten outputs",included,
+Table 7,revision_r1/data/native_matched/mean_SD_results.csv,"Common native focal flows, ten outputs",included,
+Table 7,revision_r1/data/native_forest/MEAN_SAMPLE_SD.csv,"Common native focal flows, ten outputs",included,
+Table 7,revision_r1/data/flowtransformer_native/MEAN_SAMPLE_SD.csv,"Common native focal flows, ten outputs",included,
+Table 8,revision_r1/paper_tables/ranalysis.tex,Pooled priority-window task,included,
+Table 8,evidence/locked_sources/head_ablation/head_ablation_meanstd.csv,Pooled priority-window task,included,
+Table 8,evidence/seed_level/head_ablation_seed_results.csv,Pooled priority-window task,included,
+Table 9,revision_r1/paper_tables/ranalysis.tex,Pooled priority-window targets,included,
+Table 9,revision_r1/data/masked_baselines/SEED_RESULTS.csv,Pooled priority-window targets,included,
+Table 10,revision_r1/paper_tables/ranalysis.tex,Priority-window shallow; final-flow prefix pretrained,included,
+Table 10,revision_r1/data/original_pretrained_seed_mean_sample_sd.csv,Priority-window shallow; final-flow prefix pretrained,included,
+Table 10,evidence/locked_sources/capacity/capacity_ablation_meanstd.csv,Priority-window shallow; final-flow prefix pretrained,included,
+Table 11,revision_r1/paper_tables/ranalysis.tex,"Later individual target flows, common 37 fields",included,
+Table 11,revision_r1/data/chronological_pretrained/SOURCE_SEED_MEAN_SAMPLE_SD.csv,"Later individual target flows, common 37 fields",included,
+Table 11,revision_r1/data/chronological_pretrained/TRAINING_CLASS_SUPPORT.csv,"Later individual target flows, common 37 fields",included,
+Table 11,configs/revision_r1/chronological_pretrained.json,"Later individual target flows, common 37 fields",included,
+Table 12,revision_r1/paper_tables/ranalysis.tex,Binary final-flow transfer,included,NF-ToN-IoT-v3/CICIDS public pair; balanced MQCIDS ties choose benign=0
+Table 12,revision_r1/data/transfer_majority_summary.csv,Binary final-flow transfer,included,NF-ToN-IoT-v3/CICIDS public pair; balanced MQCIDS ties choose benign=0
+Table 12,revision_r1/data/transfer_per_seed_scores.csv,Binary final-flow transfer,included,NF-ToN-IoT-v3/CICIDS public pair; balanced MQCIDS ties choose benign=0
+Table 12,revision_r1/data/transfer_source_majority_references.csv,Binary final-flow transfer,included,NF-ToN-IoT-v3/CICIDS public pair; balanced MQCIDS ties choose benign=0
+Table 12,revision_r1/data/transfer_confusion_matrices.csv,Binary final-flow transfer,included,NF-ToN-IoT-v3/CICIDS public pair; balanced MQCIDS ties choose benign=0
+Table S1,revision_r1/Supplementary_Material.pdf#page=1,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S1,revision_r1/paper_tables/evaluation.tex,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S2,revision_r1/Supplementary_Material.pdf#page=1,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S2,revision_r1/paper_tables/framework.tex,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S3,revision_r1/Supplementary_Material.pdf#page=2,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S4,revision_r1/Supplementary_Material.pdf#page=2,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S5,revision_r1/Supplementary_Material.pdf#page=3,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S6,revision_r1/Supplementary_Material.pdf#page=3,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S7,revision_r1/Supplementary_Material.pdf#page=3,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S7,revision_r1/figures/capacity_seed_intervals.pdf,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S8,revision_r1/Supplementary_Material.pdf#page=4,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S8,revision_r1/data/harmonized_unsw_rich/MODEL_MEAN_SD.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S8,revision_r1/data/harmonized_unsw_rich/SEED_RESULTS.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S9,revision_r1/Supplementary_Material.pdf#page=4,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S9,revision_r1/data/native_matched/split_class_support.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S9,revision_r1/data/native_matched/per_class.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S10,revision_r1/Supplementary_Material.pdf#page=4,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S10,revision_r1/data/masked_baselines/PER_CLASS_RESULTS.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S11,revision_r1/Supplementary_Material.pdf#page=5,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S12,revision_r1/Supplementary_Material.pdf#page=6,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied; H100 is a separate post-hoc inference-only measurement
+Table S12,revision_r1/data/original_pretrained/PER_SEED_METRICS.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied; H100 is a separate post-hoc inference-only measurement
+Table S12,revision_r1/data/original_pretrained_per_run_pooled_and_source_metrics.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied; H100 is a separate post-hoc inference-only measurement
+Table S12,revision_r1/data/h100_benchmark/A_RECORDED_MEASUREMENTS.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied; H100 is a separate post-hoc inference-only measurement
+Table S13,revision_r1/Supplementary_Material.pdf#page=7,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S13,revision_r1/data/native_single_flow/PLOT_READY_TEST.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S14,revision_r1/Supplementary_Material.pdf#page=7,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S14,revision_r1/data/native_single_flow/PER_CLASS_TEST.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S15,revision_r1/Supplementary_Material.pdf#page=8,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S15,revision_r1/data/native_single_flow/PER_CLASS_TEST.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S16,revision_r1/Supplementary_Material.pdf#page=8,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S16,revision_r1/data/native_single_flow/PER_CLASS_TEST.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S17,revision_r1/Supplementary_Material.pdf#page=9,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S17,revision_r1/data/native_forest/MEAN_SAMPLE_SD.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S17,revision_r1/data/flowtransformer_native/MEAN_SAMPLE_SD.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S18,revision_r1/Supplementary_Material.pdf#page=10,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S18,revision_r1/data/chronological_pretrained/TRAINING_CLASS_SUPPORT.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S19,revision_r1/Supplementary_Material.pdf#page=10,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S20,revision_r1/Supplementary_Material.pdf#page=11,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S20,revision_r1/data/chronological_pretrained/SOURCE_METRICS_ALL_SEEDS.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S21,revision_r1/Supplementary_Material.pdf#page=11,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S21,revision_r1/data/chronological_pretrained/CLASS_SEED_MEAN_SAMPLE_SD.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S22,revision_r1/Supplementary_Material.pdf#page=12,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S22,revision_r1/data/transfer_confusion_matrices.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S23,revision_r1/Supplementary_Material.pdf#page=12,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S23,revision_r1/data/original_pretrained_source_class_support.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S23,revision_r1/data/original_pretrained_seed_mean_sample_sd.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied
+Table S23,revision_r1/data/original_pretrained_per_class_support_f1_ap.csv,See exact supplied table and its task definition,included,Exact PDF table is retained; no source CSV is invented where none was supplied

@@ -1,103 +1,274 @@
+revision: ieee-access-r1
+source_map_csv: manifest/revision_r1_paper_source_map.csv
+source_map_readme: docs/IEEE_ACCESS_R1_SOURCE_MAP.md
+frozen_arxiv_map: manifest/arxiv_v1_paper_source_map.yaml
 paper_source_map:
   figure_1:
-    paper_pdf: figures/paper/fig01_pipeline.pdf
-    preview_png: figures/paper/fig01_pipeline.png
+    title: "Pipeline"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig01_pipeline_rendered.pdf"
+      - "scripts/build_windows.py"
+      - "src_artifact/temporalization.py"
   figure_2:
-    paper_pdf: figures/paper/fig02_temporalization.pdf
-    preview_png: figures/paper/fig02_temporalization.png
-    evidence_csv: evidence/locked_sources/temporalization/temporalization_values.csv
+    title: "Context-label agreement"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig_context_label_agreement.pdf"
   figure_3:
-    paper_pdf: figures/paper/fig03_capacity_heatmap.pdf
-    preview_png: figures/paper/fig03_capacity_heatmap.png
-    evidence_csv: evidence/locked_sources/capacity/capacity_ablation_meanstd.csv
+    title: "Capacity heatmap"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig_capacity_heatmap_v2-crop.pdf"
+      - "evidence/locked_sources/capacity/capacity_ablation_meanstd.csv"
+      - "revision_r1/figures/capacity_seed_intervals.pdf"
+      - "evidence/seed_level/capacity_ablation_seed_results.csv"
   figure_4:
-    paper_pdf: figures/paper/fig04_head_ablation.pdf
-    preview_png: figures/paper/fig04_head_ablation.png
-    evidence_csv: evidence/locked_sources/head_ablation/head_ablation_meanstd.csv
+    title: "Shallow / pretrained operating points"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig_llm_vs_shallow_main_v4.pdf"
+      - "revision_r1/data/original_pretrained_seed_mean_sample_sd.csv"
+      - "evidence/locked_sources/llm_comparison/shallow_vs_llm_comparison.csv"
   figure_5:
-    paper_pdf: figures/paper/fig05_shallow_vs_llm.pdf
-    preview_png: figures/paper/fig05_shallow_vs_llm.png
-    evidence_csv: evidence/locked_sources/llm_comparison/shallow_vs_llm_comparison.csv
+    title: "Context tradeoff"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig06_context_tradeoff_label_fixed.pdf"
+      - "evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv"
+      - "evidence/locked_sources/reproduction_inputs/section7_7_shallow_context_manifest.csv"
+      - "evidence/locked_sources/reproduction_inputs/section7_7_llm_context_manifest.csv"
   figure_6:
-    paper_pdf: figures/paper/fig06_context_efficiency.pdf
-    preview_png: figures/paper/fig06_context_efficiency.png
-    evidence_csv: evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv
+    title: "Pareto tradeoff"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig07_pareto_tradeoff_label_fixed.pdf"
+      - "evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv"
+      - "evidence/locked_sources/reproduction_inputs/section7_7_shallow_context_manifest.csv"
+      - "evidence/locked_sources/reproduction_inputs/section7_7_llm_context_manifest.csv"
   figure_7:
-    paper_pdf: figures/paper/fig07_efficiency_frontier.pdf
-    preview_png: figures/paper/fig07_efficiency_frontier.png
-    evidence_csv: evidence/locked_sources/efficiency/efficiency_context_tradeoff.csv
-  figure_8:
-    paper_pdf: figures/paper/fig08_per_dataset_validation.pdf
-    preview_png: figures/paper/fig08_per_dataset_validation.png
-    evidence_csv: evidence/locked_sources/per_dataset_validation/per_dataset_validation.csv
-  feature_mapping:
-    specification_csv: docs/feature_specification.csv
-    specification_md: docs/feature_specification.md
-    source_mapping_csv: docs/source_feature_mapping.csv
-    excluded_fields_csv: docs/excluded_identifier_fields.csv
-  schema_harmonization:
-    documentation: docs/schema_harmonization.md
-    reference_script: scripts/data_preparation/harmonize_schema.py
-    self_test_output: outputs/harmonize_schema_self_test.json
-    source_summary: outputs/harmonization_source_summary.json
-  label_harmonization:
-    mapping_csv: docs/label_harmonization.csv
-    documentation: docs/label_harmonization.md
-  table_i:
-    evidence_csv: evidence/locked_sources/structural_preservation/structural_preservation_paper_table.csv
-    evidence_tex: evidence/locked_sources/structural_preservation/structural_preservation_paper_table.tex
-    full_summary_csv: evidence/locked_sources/structural_preservation/structural_preservation_summary.csv
-    sanity_json: evidence/locked_sources/structural_preservation/structural_preservation_sanity.json
-    notes: Structural preservation under matched window length and stride; retention uses emittable related-flow
-      pairs.
-  deployment:
-    evidence_csv: evidence/deployment/deployment_benchmark_summary.csv
-  representation_ablation:
-    evidence_csv: evidence/locked_sources/representation/representation_ablation.csv
-  structural_preservation:
-    readme: evidence/locked_sources/structural_preservation/README.md
-    recipe_script: scripts/verification/compute_structural_preservation_recipe.py
-  shallow_capacity_parameter_audit:
-    evidence_csv: evidence/locked_sources/capacity/capacity_ablation_meanstd.csv
-    parameter_audit_csv: evidence/locked_sources/capacity/shallow_capacity_parameter_audit.csv
-    notes: Shallow capacity evidence and parameter-count audit.
-  rq5_cross_dataset_generalization:
-    paper_table_csv: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_paper_table.csv
-    paper_table_tex: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_paper_table.tex
-    raw_csv: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_raw.csv
-    readme: evidence/locked_sources/rq5_cross_dataset/README.md
-    statistics_json: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_statistics.json
-  section_iii_e_streaming_temporalization_microbenchmark:
-    comparison_csv: evidence/locked_sources/temporalization_streaming/streaming_temporalization_comparison.csv
-    raw_runs_csv: evidence/locked_sources/temporalization_streaming/streaming_temporalization_raw_runs.csv
-    summary_csv: evidence/locked_sources/temporalization_streaming/streaming_temporalization_summary.csv
-    correctness_json: evidence/locked_sources/temporalization_streaming/streaming_temporalization_correctness.json
-    environment_json: evidence/locked_sources/temporalization_streaming/streaming_temporalization_environment.json
-    readme: evidence/locked_sources/temporalization_streaming/README.md
-    benchmark_script: scripts/verification/benchmark_temporalization_streaming.py
-    verification_script: scripts/verification/verify_streaming_temporalization_benchmark.py
-    supplementary_note: docs/supplementary/11_streaming_temporalization_benchmark.md
-    notes: Matched streaming window construction conditioned on precomputed session identifiers; session-ID
-      derivation is outside the benchmark.
-  supplementary_ablations:
-    context_length_figure_pdf: figures/supplementary/modernbert_context_ablation.pdf
-    context_length_preview_png: figures/supplementary/modernbert_context_ablation.png
-    context_length_evidence_csv: evidence/locked_sources/context_length/modernbert_context_ablation.csv
-    pretraining_figure_pdf: figures/supplementary/llm_pretraining_ablation.pdf
-    pretraining_preview_png: figures/supplementary/llm_pretraining_ablation.png
-    pretraining_evidence_csv: evidence/locked_sources/llm_comparison/llm_pretraining_meanstd.csv
-    encoder_decoder_figure_pdf: figures/supplementary/encoder_decoder_comparison.pdf
-    encoder_decoder_preview_png: figures/supplementary/encoder_decoder_comparison.png
-    encoder_decoder_evidence_csv: evidence/locked_sources/llm_comparison/encoder_decoder_comparison.csv
-    robustness_sensitivity_csv: evidence/robustness_sensitivity/robustness_sensitivity_summary.csv
-    robustness_sensitivity_verifier: scripts/verification/verify_robustness_sensitivity.py
-    notes: Supplementary ablation assets retained for additional analysis; the current paper has Figures
-      1--8.
-  table_v:
-    evidence_csv: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_paper_table.csv
-    evidence_tex: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_paper_table.tex
-    raw_csv: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_raw.csv
-    readme: evidence/locked_sources/rq5_cross_dataset/README.md
-    notes: RQ5 cross-dataset generalization table; transfer is evaluated without fine-tuning; statistical
-      trend evidence is packaged separately.
-    statistics_json: evidence/locked_sources/rq5_cross_dataset/rq5_cross_dataset_statistics.json
+    title: "Task-specific checks"
+    task: "Paper figure; populations remain task-specific"
+    artifact_paths:
+      - "revision_r1/figures/fig08_task_specific_checks.pdf"
+      - "revision_r1/data/native_single_flow/PLOT_READY_TEST.csv"
+  table_1:
+    title: "Context in related work"
+    task: "Related-work comparison"
+    artifact_paths:
+      - "revision_r1/paper_tables/related_work_table.tex"
+  table_2:
+    title: "Structural preservation"
+    task: "Structural diagnostic, k32/s16"
+    artifact_paths:
+      - "revision_r1/paper_tables/framework.tex"
+      - "evidence/locked_sources/structural_preservation/structural_preservation_paper_table.csv"
+  table_3:
+    title: "Window/stride sensitivity"
+    task: "Structural diagnostic"
+    artifact_paths:
+      - "revision_r1/paper_tables/framework.tex"
+      - "evidence/locked_sources/structural_preservation/structural_preservation_summary.csv"
+  table_4:
+    title: "CPU construction timing"
+    task: "Window construction on fixed streams"
+    artifact_paths:
+      - "revision_r1/paper_tables/framework.tex"
+      - "evidence/locked_sources/temporalization_streaming/streaming_temporalization_raw_runs.csv"
+      - "evidence/locked_sources/temporalization_streaming/streaming_temporalization_correctness.json"
+  table_5:
+    title: "Prepared flow class composition"
+    task: "Prepared individual flows"
+    artifact_paths:
+      - "revision_r1/paper_tables/evaluation.tex"
+      - "revision_r1/Supplementary_Material.pdf#page=1"
+  table_6:
+    title: "Evaluated inputs and settings"
+    task: "Multiple tasks with distinct target units"
+    artifact_paths:
+      - "revision_r1/paper_tables/evaluation.tex"
+      - "revision_r1/Supplementary_Material.pdf"
+  table_7:
+    title: "Native matched constructions"
+    task: "Common native focal flows, ten outputs"
+    artifact_paths:
+      - "revision_r1/paper_tables/ranalysis.tex"
+      - "revision_r1/data/native_matched/mean_SD_results.csv"
+      - "revision_r1/data/native_forest/MEAN_SAMPLE_SD.csv"
+      - "revision_r1/data/flowtransformer_native/MEAN_SAMPLE_SD.csv"
+  table_8:
+    title: "Classification heads"
+    task: "Pooled priority-window task"
+    artifact_paths:
+      - "revision_r1/paper_tables/ranalysis.tex"
+      - "evidence/locked_sources/head_ablation/head_ablation_meanstd.csv"
+      - "evidence/seed_level/head_ablation_seed_results.csv"
+  table_9:
+    title: "Masked classical / neural baselines"
+    task: "Pooled priority-window targets"
+    artifact_paths:
+      - "revision_r1/paper_tables/ranalysis.tex"
+      - "revision_r1/data/masked_baselines/SEED_RESULTS.csv"
+  table_10:
+    title: "Representative operating points"
+    task: "Priority-window shallow; final-flow prefix pretrained"
+    artifact_paths:
+      - "revision_r1/paper_tables/ranalysis.tex"
+      - "revision_r1/data/original_pretrained_seed_mean_sample_sd.csv"
+      - "evidence/locked_sources/capacity/capacity_ablation_meanstd.csv"
+  table_11:
+    title: "Chronological pretrained comparison"
+    task: "Later individual target flows, common 37 fields"
+    artifact_paths:
+      - "revision_r1/paper_tables/ranalysis.tex"
+      - "revision_r1/data/chronological_pretrained/SOURCE_SEED_MEAN_SAMPLE_SD.csv"
+      - "revision_r1/data/chronological_pretrained/TRAINING_CLASS_SUPPORT.csv"
+      - "configs/revision_r1/chronological_pretrained.json"
+  table_12:
+    title: "Six directed binary transfers"
+    task: "Binary final-flow transfer"
+    artifact_paths:
+      - "revision_r1/paper_tables/ranalysis.tex"
+      - "revision_r1/data/transfer_majority_summary.csv"
+      - "revision_r1/data/transfer_per_seed_scores.csv"
+      - "revision_r1/data/transfer_source_majority_references.csv"
+      - "revision_r1/data/transfer_confusion_matrices.csv"
+  table_s1:
+    title: "Supplementary Table 1"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=1"
+      - "revision_r1/paper_tables/evaluation.tex"
+  table_s2:
+    title: "Supplementary Table 2"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=1"
+      - "revision_r1/paper_tables/framework.tex"
+  table_s3:
+    title: "Supplementary Table 3"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=2"
+  table_s4:
+    title: "Supplementary Table 4"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=2"
+  table_s5:
+    title: "Supplementary Table 5"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=3"
+  table_s6:
+    title: "Supplementary Table 6"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=3"
+  table_s7:
+    title: "Supplementary Table 7"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=3"
+      - "revision_r1/figures/capacity_seed_intervals.pdf"
+  table_s8:
+    title: "Supplementary Table 8"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=4"
+      - "revision_r1/data/harmonized_unsw_rich/MODEL_MEAN_SD.csv"
+      - "revision_r1/data/harmonized_unsw_rich/SEED_RESULTS.csv"
+  table_s9:
+    title: "Supplementary Table 9"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=4"
+      - "revision_r1/data/native_matched/split_class_support.csv"
+      - "revision_r1/data/native_matched/per_class.csv"
+  table_s10:
+    title: "Supplementary Table 10"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=4"
+      - "revision_r1/data/masked_baselines/PER_CLASS_RESULTS.csv"
+  table_s11:
+    title: "Supplementary Table 11"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=5"
+  table_s12:
+    title: "Supplementary Table 12"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=6"
+      - "revision_r1/data/original_pretrained/PER_SEED_METRICS.csv"
+      - "revision_r1/data/original_pretrained_per_run_pooled_and_source_metrics.csv"
+      - "revision_r1/data/h100_benchmark/A_RECORDED_MEASUREMENTS.csv"
+  table_s13:
+    title: "Supplementary Table 13"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=7"
+      - "revision_r1/data/native_single_flow/PLOT_READY_TEST.csv"
+  table_s14:
+    title: "Supplementary Table 14"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=7"
+      - "revision_r1/data/native_single_flow/PER_CLASS_TEST.csv"
+  table_s15:
+    title: "Supplementary Table 15"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=8"
+      - "revision_r1/data/native_single_flow/PER_CLASS_TEST.csv"
+  table_s16:
+    title: "Supplementary Table 16"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=8"
+      - "revision_r1/data/native_single_flow/PER_CLASS_TEST.csv"
+  table_s17:
+    title: "Supplementary Table 17"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=9"
+      - "revision_r1/data/native_forest/MEAN_SAMPLE_SD.csv"
+      - "revision_r1/data/flowtransformer_native/MEAN_SAMPLE_SD.csv"
+  table_s18:
+    title: "Supplementary Table 18"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=10"
+      - "revision_r1/data/chronological_pretrained/TRAINING_CLASS_SUPPORT.csv"
+  table_s19:
+    title: "Supplementary Table 19"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=10"
+  table_s20:
+    title: "Supplementary Table 20"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=11"
+      - "revision_r1/data/chronological_pretrained/SOURCE_METRICS_ALL_SEEDS.csv"
+  table_s21:
+    title: "Supplementary Table 21"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=11"
+      - "revision_r1/data/chronological_pretrained/CLASS_SEED_MEAN_SAMPLE_SD.csv"
+  table_s22:
+    title: "Supplementary Table 22"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=12"
+      - "revision_r1/data/transfer_confusion_matrices.csv"
+  table_s23:
+    title: "Supplementary Table 23"
+    task: "See exact supplied table and its task definition"
+    artifact_paths:
+      - "revision_r1/Supplementary_Material.pdf#page=12"
+      - "revision_r1/data/original_pretrained_source_class_support.csv"
+      - "revision_r1/data/original_pretrained_seed_mean_sample_sd.csv"
+      - "revision_r1/data/original_pretrained_per_class_support_f1_ap.csv"

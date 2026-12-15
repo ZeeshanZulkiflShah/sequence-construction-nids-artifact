@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{How intrusion and traffic classifiers construct context.}
+\label{tab:related_work_context}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.8cm}@{}}
+\toprule
+Study & Input & Context & Evaluation setting \\
+\midrule
+Kitsune~\cite{mirsky2018kitsune} & Packet-derived statistics & Decayed statistics per host, channel, and socket & Anomaly detection on attack captures \\
+Corsini et al.~\cite{corsini2021evaluation} & NetFlow records & Temporal sequences within attack scenarios & CICIDS2017 and CTU-13 \\
+FlowTransformer~\cite{manocchio2024flowtransformer} & Encoded flow records & A sequence of flows ending at the flow being classified & Binary final-flow classification \\
+YaTC~\cite{zhao2023yatc} & Packet headers and payloads & Hierarchical packet and flow representations & Encrypted and other traffic classification \\
+Martin-Reizabal et al.~\cite{martin2026transformer} & Flow records as tokens & Fixed-duration windows & IoT traffic, temporally blocked evaluation \\
+This work & Structured features or serialized field--value text & Fixed-count windows over the traffic stream or within communication groups & Multiclass attack-family recognition \\
+\bottomrule
+\end{tabularx}
+\end{table*}

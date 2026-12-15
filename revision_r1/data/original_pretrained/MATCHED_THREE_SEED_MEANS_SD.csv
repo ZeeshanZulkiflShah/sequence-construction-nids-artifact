@@ -1,0 +1,13 @@
+family,split,metric,distinct_verified_seeds,status,mean,sample_sd_ddof1,interpretation
+modernbert,val,accuracy,3,MATCHED_THREE_SEEDS,0.9631019387116948,0.0002053910677327702,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+modernbert,val,f1_macro,3,MATCHED_THREE_SEEDS,0.7974927714742638,0.0006465060730990848,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+modernbert,val,loss,3,MATCHED_THREE_SEEDS,0.12863928576310477,0.00081888178330865,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+modernbert,test,accuracy,3,MATCHED_THREE_SEEDS,0.9628100124235034,0.00019145213473857953,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+modernbert,test,f1_macro,3,MATCHED_THREE_SEEDS,0.7960417396095367,0.00027541188053047897,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+modernbert,test,loss,3,MATCHED_THREE_SEEDS,0.12941199044386545,0.001181903124895487,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+qwen,val,accuracy,3,MATCHED_THREE_SEEDS,0.9670945255418784,0.0003620080930552966,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+qwen,val,f1_macro,3,MATCHED_THREE_SEEDS,0.8023138632782043,0.0014026080481163218,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+qwen,val,loss,3,MATCHED_THREE_SEEDS,0.10687852154175441,0.0013691923345624663,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+qwen,test,accuracy,3,MATCHED_THREE_SEEDS,0.9667824659887422,0.0001479110225769149,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+qwen,test,f1_macro,3,MATCHED_THREE_SEEDS,0.8011923305703634,0.0009908664159982666,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim
+qwen,test,loss,3,MATCHED_THREE_SEEDS,0.10818750411272049,0.0005521735279652483,configured-seed repetitions; initial head is not controlled by seed argument; no bitwise reproducibility claim

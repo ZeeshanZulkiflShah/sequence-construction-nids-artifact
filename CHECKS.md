@@ -1,13 +1,15 @@
-# Checks
+# Release checks
 
-The repository contains the files listed in `manifest/artifact_manifest.csv`. Verification and dry-run commands must pass, all mapped paths must resolve, and the checksum policy must validate before release.
+The current paper has Figures 1–7, Tables 1–12 and Supplementary Tables S1–S23. The final mapping is `manifest/revision_r1_paper_source_map.csv`; earlier numbering remains in the archived arXiv maps and tag.
 
-Paper figures are stored in `figures/paper/` and are limited to Figures 1--8. Supplementary ablation figures are stored in `figures/supplementary/`. Feature, schema, and label harmonization files are stored in `docs/`.
+Run only the read-only verifiers to check this release:
 
-A concise record of the release checks is stored in `outputs/verification_command_results.csv`.
+```bash
+python revision_r1/verify_revision.py
+python scripts/verification/verify_ieee_access_r1.py
+python scripts/verification/verify_manifest_integrity.py
+```
 
-## Checksum Policy
+`revision_r1/SHA256SUMS.txt` is the author's unchanged overlay manifest. `manifest/artifact_manifest.csv` indexes every intended tracked file. Its own size/hash fields and those of `manifest/checksums_sha256.txt` are blank to avoid recursive hashing. The global checksum file hashes every tracked file except itself, including the artifact manifest. The existing integrity verifier enforces that policy.
 
-`manifest/checksums_sha256.txt` contains SHA-256 hashes for every intended tracked artifact file except `manifest/checksums_sha256.txt` itself. The checksum file is self-excluded because its final contents cannot contain a stable hash of itself.
-
-`manifest/artifact_manifest.csv` lists every intended tracked artifact file. Its `sha256` and `size_bytes` fields are intentionally blank for `manifest/artifact_manifest.csv` and `manifest/checksums_sha256.txt`: the manifest avoids hashing itself, and it avoids a checksum-file hash that would create a recursive dependency. `scripts/verification/verify_manifest_integrity.py` enforces this documented acyclic policy.
+Release verification checks links, exact overlay bytes, numerical summaries, task/source/tie qualifications and privacy exclusions. It does not execute experiments, train models, score predictions, regenerate figures or benchmark hardware. Historical verification reports under `outputs/` remain frozen records of the earlier artifact; current verification results are under `verification/reports/ieee_access_r1_verification.json`.

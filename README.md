@@ -1,99 +1,32 @@
-# Transformer-based Network Intrusion Detection: Reproducibility Artifact
+# Sequence construction for Transformer-based network intrusion detection
 
-This repository provides the reproducibility materials accompanying the research preprint *Beyond Model Scaling: Rethinking Sequence Construction for Transformer-based Network Intrusion Detection*. It includes implementation components, experimental evidence, supplementary analyses, and verification utilities supporting the reported findings.
+This repository accompanies *Beyond Model Scaling: Rethinking Sequence Construction for Transformer-Based Network Intrusion Detection*. The current scientific artifact is the IEEE Access R1 revision for manuscript Access-2026-56684.
 
-Full-scale reproduction requires compatible external data and model assets. The included scripts verify evidence files, validate preprocessing/window-construction recipes, and run synthetic smoke tests.
+## Start here
 
-## Quick Start
+- [Final paper-to-artifact map: Figures 1–7, Tables 1–12, S1–S23](docs/IEEE_ACCESS_R1_SOURCE_MAP.md)
+- [Reviewed 63-file revision overlay](revision_r1/README.md)
+- [Exact scientific Supplementary Material](revision_r1/Supplementary_Material.pdf)
+- [Implementation scope and available code](docs/IEEE_ACCESS_R1_IMPLEMENTATION.md)
+- [Complete file index](manifest/artifact_manifest.csv)
+- [Machine-readable final map](manifest/revision_r1_paper_source_map.csv)
 
-Verify the packaged evidence:
+Verify the aggregate evidence and complete release without training, inference or benchmark execution:
 
 ```bash
-python scripts/data_preparation/verify_feature_and_label_mappings.py
-python scripts/verification/verify_remaining_locked_sources.py
-python scripts/verification/verify_streaming_temporalization_benchmark.py
-python scripts/verification/verify_robustness_sensitivity.py
+python revision_r1/verify_revision.py
+python scripts/verification/verify_ieee_access_r1.py
 python scripts/verification/verify_manifest_integrity.py
 ```
 
-Validate the recipe interfaces with synthetic or dry-run inputs:
+## Scientific scope
 
-```bash
-python scripts/smoke_test_training_interface.py
-python scripts/train.py --config configs/shallow_session.yaml --dry-run
-python scripts/train.py --config configs/llm_modernbert_512.yaml --dry-run
-python scripts/build_windows.py --config configs/build_windows_session.yaml --dry-run
-python scripts/data_preparation/harmonize_schema.py --self-test
-```
+The native matched experiment scores common individual focal flows. The original shallow task uses pooled priority-window labels; the original pretrained task uses final-flow labels with a truncated window prefix. Chronological pretrained results score later target flows with complete focal records. Binary-transfer results retain their original source/target populations. Their metric denominators and targets must be read separately.
 
-## Repository Layout
+Table 12 explicitly uses **NF-ToN-IoT-v3** for the public-to-public CICIDS pair and **NF-UNSW-NB15-v3** for the separate MQCIDS-inclusive UNSW rows. Balanced MQCIDS source-training ties use benign class 0. Learned-model scores, average precision and transfer statistics are unchanged. Historical resource-benchmark precision and TF32 state are unrecorded; no end-to-end alert latency is claimed.
 
-- `manifest/`: source map, claim-to-file map, run index, scope summary,
-  checksums, and artifact manifest.
-- `evidence/locked_sources/`: CSV sources for paper tables and figures,
-  including the structural-preservation evidence and shallow-capacity
-  parameter-count audit.
-- `evidence/locked_sources/structural_preservation/`: locked evidence and
-  notes for the structural-preservation diagnostic in Table I.
-- `evidence/locked_sources/rq5_cross_dataset/`: locked evidence and
-  notes for the RQ5 cross-dataset generalization table.
-- `evidence/locked_sources/temporalization_streaming/`: locked evidence and notes for the matched streaming temporalization microbenchmark.
-- `evidence/seed_level/`: compact seed-level summaries for reported
-  variability.
-- `evidence/deployment/`: deployment benchmark summary.
-- `evidence/robustness_sensitivity/`: robustness and sensitivity summary.
-- `figures/paper/`: paper PDF figures 1--8 and PNG previews.
-- `figures/supplementary/`: supplementary ablation figures retained as supplementary evidence.
-- `verification/reports/`: verification summaries.
-- `scripts/`: self-contained verification, data-preparation, benchmark-summary,
-  and recipe helpers.
-- `configs/`: recipe configs documenting external inputs and hyperparameters.
-- `src_artifact/`: minimal model, metric, data, and recipe helpers used by the
-  scripts.
-- `run_metadata/`: selected metadata for representative paper
-  configurations.
+## Retained frozen artifact
 
-Start with `manifest/paper_source_map.yaml` for the paper-level source map.
+The original [`arxiv-v1-artifact`](https://github.com/ZeeshanZulkiflShah/sequence-construction-nids-artifact/tree/arxiv-v1-artifact) remains frozen at commit `a81485152b2bd1353eccb8cec0c560680075f945`. Its [source map](manifest/arxiv_v1_paper_source_map.yaml) and [claim map](manifest/arxiv_v1_claim_to_file_map.csv) are retained separately from the revised numbering. Original structural/construction records, capacity/head/context studies, sanitized implementations and historical figures remain available. The new overlay supplements those records rather than overwriting them.
 
-## Supplementary Material
-
-The supplementary appendix is available in
-`docs/supplementary/`.
-
-This material expands the paper appendix with additional implementation
-details, dataset notes, schema harmonization notes, model descriptions,
-experimental settings, additional ablations, reproducibility guidance, and
-frequently asked questions.
-
-Start with `docs/supplementary/README.md`, which links to the supplementary
-sections:
-
-- `01_overview.md`: overview of the supplementary material.
-- `02_datasets.md`: dataset descriptions and scope.
-- `03_schema_harmonization.md`: schema alignment and preprocessing details.
-- `04_feature_schema.md`: feature schema summary.
-- `05_experimental_setup.md`: experimental configuration.
-- `06_transformer_models.md`: shallow and pretrained transformer model details.
-- `07_design_guidelines.md`: practical design recommendations.
-- `08_additional_ablations.md`: supplementary ablation summaries.
-- `09_reproducibility.md`: reproducibility and artifact-use notes.
-- `10_faq.md`: artifact FAQ.
-
-The supplementary material provides additional implementation and ablation details. It does not
-contain raw traffic data, restricted logs, serialized arrays, checkpoints, or
-identifying project metadata.
-
-## Feature and Label Harmonization
-
-The schema and label mapping layer is documented in
-`docs/feature_specification.csv`, `docs/source_feature_mapping.csv`,
-`docs/schema_harmonization.md`, and `docs/label_harmonization.csv`.
-
-The reference recipe `scripts/data_preparation/harmonize_schema.py` applies
-source-to-canonical feature mapping, derived-feature construction, identifier
-exclusion, and label mapping rules to compatible input tables. Derived frequency
-state is fitted on training rows and reused for validation/test rows.
-
-Run `python scripts/data_preparation/verify_feature_and_label_mappings.py` and
-`python scripts/data_preparation/harmonize_schema.py --self-test` to validate
-the packaged specifications.
+The release includes aggregate scientific evidence and reference implementation components. Private data, serialized windows, individual predictions, checkpoint weights, internal audits, correspondence and author-only workflow material are not included. Full-scale replay requires compatible external data/model assets; see [reproducibility](REPRODUCIBILITY.md), [data scope](DATA.md) and [metrics](METRICS.md).

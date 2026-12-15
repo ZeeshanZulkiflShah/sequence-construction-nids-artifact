@@ -1,0 +1,126 @@
+\begin{table}[!t]
+\centering
+\caption{Macro-F1 on common native UNSW-NB15 flows. All entries are means and sample SDs over three seeds; bold entries are highest within each construction.}
+\label{tab:paired_views}
+\footnotesize
+\setlength{\tabcolsep}{2.0pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Focal only & Sliding & Session \\
+\midrule
+Random forest & $0.5250\pm0.0008$ & $0.4547\pm0.0053$ & $0.4927\pm0.0008$ \\
+FlowTransformer & --- & $0.4960\pm0.0008$ & $0.4879\pm0.0249$ \\
+Our encoder & $\boldsymbol{0.5388\pm0.0259}$ & $\boldsymbol{0.5397\pm0.0055}$ & $\boldsymbol{0.5477\pm0.0073}$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[t]
+\caption{Classification heads on MQCIDS session windows at $(d,L,H)=(256,2,4)$. Values give mean and sample SD over three seeds; bold values are best within each model family.}
+\label{tab:head_ablation}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.8pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Model & Head & Macro-F1 & Macro AP & Accuracy \\
+\midrule
+ST-Enc & Mean & $\boldsymbol{0.9456\pm0.0063}$ & $0.9467\pm0.0145$ & $\boldsymbol{0.9961\pm0.0005}$ \\
+ST-Enc & CLS & $0.9367\pm0.0053$ & $0.9528\pm0.0084$ & $0.9956\pm0.0003$ \\
+ST-Enc & Attention & $0.9428\pm0.0051$ & $\boldsymbol{0.9650\pm0.0060}$ & $0.9960\pm0.0002$ \\
+ST-Enc & Last & $0.8894\pm0.0831$ & $0.9432\pm0.0163$ & $0.9955\pm0.0003$ \\
+ST-Dec & Mean & $0.8665\pm0.0551$ & $0.9460\pm0.0123$ & $0.9955\pm0.0010$ \\
+ST-Dec & Attention & $\boldsymbol{0.9154\pm0.0366}$ & $\boldsymbol{0.9560\pm0.0032}$ & $0.9956\pm0.0005$ \\
+ST-Dec & Last & $0.8973\pm0.0803$ & $0.9496\pm0.0264$ & $\boldsymbol{0.9959\pm0.0008}$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Classifiers on common MQCIDS test windows with endpoint and session tokens masked. Stochastic entries give mean and sample SD over three seeds; LR is one deterministic fit. Bold values are highest in each metric.}
+\label{tab:masked_baselines_main}
+\footnotesize
+\setlength{\tabcolsep}{2.3pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Macro-F1 & Macro AP & Accuracy \\
+\midrule
+LR & $0.9478$ & $\mathbf{0.9603}$ & $0.9966$ \\
+RF & $\boldsymbol{0.9545\pm0.0011}$ & $0.9508\pm0.0028$ & $\boldsymbol{0.9970\pm0.0001}$ \\
+GRU & $0.9539\pm0.0036$ & $0.9563\pm0.0036$ & $\boldsymbol{0.9970\pm0.0001}$ \\
+Encoder & $0.9467\pm0.0046$ & $0.9557\pm0.0122$ & $0.9966\pm0.0003$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Representative operating points on MQCIDS session windows. Macro-F1 is the mean $\pm$ sample SD over three runs; pretrained macro AP gives the three-run mean. The shallow and pretrained tasks cover five and seven test classes, respectively.}
+\label{tab:capacity_summary}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Model & $(d,L,H)$ & Params & Macro-F1 & Macro AP \\
+\midrule
+ST-B1 & $(64,1,2)$ & 0.20M & $0.8538\pm0.1355$ & 0.8556 \\
+ST-B2 & $(128,1,4)$ & 0.44M & $0.9410\pm0.0050$ & 0.9378 \\
+ST-B3 & $(64,4,2)$ & 0.65M & $\boldsymbol{0.9468\pm0.0026}$ & \textbf{0.9580} \\
+ST-B4 & $(256,4,8)$ & 3.38M & $0.9339\pm0.0165$ & 0.9361 \\
+\midrule
+ModernBERT & $(768,22,12)$ & 149M & $0.7960\pm0.0003$ & 0.8285 \\
+Qwen2.5-0.5B & $(896,24,14/2)$ & 494M & $0.8012\pm0.0010$ & 0.8337 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\parbox{\columnwidth}{\footnotesize $14/2$ denotes query and key/value heads. Table~S12 gives individual pretrained scores and their sample SDs.}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\caption{Chronological pretrained evaluation: 10,000 target flows per source, with model results reported as mean $\pm$ sample SD over three runs. The reference predicts the most frequent training class from that source. The class count gives positive-support test families; the models retain seven outputs.}
+\label{tab:chrono_source_main}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+& & & \multicolumn{2}{c}{ModernBERT} & \multicolumn{2}{c}{Qwen2.5-0.5B} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Source & Classes & Reference F1 & Macro-F1 & Macro AP & Macro-F1 & Macro AP \\
+\midrule
+UNSW & 5 & 0.1857 & $0.1857\pm0.0000$ & $0.2043\pm0.0018$ & $0.1857\pm0.0000$ & $0.2036\pm0.0007$ \\
+CICIDS & 2 & 0.4197 & $0.4273\pm0.0001$ & $0.6442\pm0.0587$ & $0.4273\pm0.0001$ & $0.5579\pm0.0847$ \\
+Suricata & 6 & 0.0139 & $0.3981\pm0.0031$ & $0.4454\pm0.0067$ & $0.3876\pm0.0151$ & $0.4786\pm0.0347$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Binary transfer across the six directed settings, averaged over three seeds. Within-source F1 uses the source test partition. The majority reference predicts the source-training majority class on the target test set. MQCIDS includes the public benign backgrounds described in Section~\ref{sec:experimental_setup}.}
+\label{tab:cross_dataset}
+\setlength{\tabcolsep}{2.1pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Train & Test & \makecell{Within F1\\Sliding/Session} & \makecell{Majority\\F1} & \makecell{Sliding\\F1} & \makecell{Session\\F1} & \makecell{TRG\\Sliding} & \makecell{TRG\\Session} \\
+\midrule
+CICIDS & ToN-IoT & 0.619/0.621 & 0.420 & 0.420 & 0.423 & 0.199 & 0.198 \\
+CICIDS & MQCIDS & 0.514/0.494 & 0.333 & 0.333 & 0.333 & 0.181 & 0.161 \\
+UNSW & MQCIDS & 0.995/0.996 & 0.333 & 0.383 & 0.439 & 0.612 & 0.557 \\
+ToN-IoT & CICIDS & 0.958/0.957 & 0.473 & 0.480 & 0.506 & 0.477 & 0.451 \\
+MQCIDS & UNSW & 0.985/0.992 & 0.494 & 0.479 & 0.482 & 0.506 & 0.510 \\
+MQCIDS & CICIDS & 0.985/0.992 & 0.473 & 0.387 & 0.355 & 0.598 & 0.637 \\
+\midrule
+Avg. & -- & 0.843/0.842 & --- & 0.414 & 0.423 & 0.429 & 0.419 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\parbox{\textwidth}{\footnotesize UNSW denotes NF-UNSW-NB15-v3; ToN-IoT denotes NF-ToN-IoT-v3. The two MQCIDS-source references use the benign tie rule for balanced training labels.}
+\end{table*}

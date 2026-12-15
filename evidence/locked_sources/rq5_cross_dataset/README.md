@@ -1,3 +1,5 @@
+> Frozen arXiv-v1 reporting layer. Numerical records and statistics here are retained unchanged. The current IEEE Access R1 [Table 12 evidence](../../../revision_r1/data/transfer_majority_summary.csv) identifies the public CICIDS pair as NF-ToN-IoT-v3; the separate MQCIDS-inclusive UNSW rows use NF-UNSW-NB15-v3. See the [final map](../../../docs/IEEE_ACCESS_R1_SOURCE_MAP.md).
+
 # RQ5 Cross-Dataset Generalization
 
 This directory contains the supplementary cross-dataset transfer table used

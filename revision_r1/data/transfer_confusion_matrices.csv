@@ -1,0 +1,433 @@
+source,target,view,seed,scope,partition,true_class,predicted_class,count,actual_source_dataset,actual_target_dataset,table12_row
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_test,benign,benign,4642,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_test,benign,attack,211,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_test,attack,benign,409,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_test,attack,attack,140,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_val,benign,benign,4123,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_val,benign,attack,229,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_val,attack,benign,395,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,source_val,attack,attack,155,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,target_test,benign,benign,48623,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,target_test,benign,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,target_test,attack,benign,18568,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,0,direct matched core40 binary transfer,target_test,attack,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_test,benign,benign,4665,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_test,benign,attack,188,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_test,attack,benign,433,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_test,attack,attack,116,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_val,benign,benign,4164,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_val,benign,attack,188,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_val,attack,benign,426,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,source_val,attack,attack,124,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,target_test,benign,benign,48623,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,target_test,benign,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,target_test,attack,benign,18568,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,1,direct matched core40 binary transfer,target_test,attack,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_test,benign,benign,4711,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_test,benign,attack,142,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_test,attack,benign,422,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_test,attack,attack,127,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_val,benign,benign,4189,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_val,benign,attack,163,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_val,attack,benign,412,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,source_val,attack,attack,138,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,target_test,benign,benign,48623,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,target_test,benign,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,target_test,attack,benign,18568,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,sliding,2,direct matched core40 binary transfer,target_test,attack,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_test,benign,benign,4659,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_test,benign,attack,194,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_test,attack,benign,405,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_test,attack,attack,144,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_val,benign,benign,4135,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_val,benign,attack,217,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_val,attack,benign,403,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,source_val,attack,attack,147,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,target_test,benign,benign,48296,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,target_test,benign,attack,327,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,target_test,attack,benign,18346,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,0,direct matched core40 binary transfer,target_test,attack,attack,222,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_test,benign,benign,4636,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_test,benign,attack,217,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_test,attack,benign,420,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_test,attack,attack,129,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_val,benign,benign,4127,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_val,benign,attack,225,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_val,attack,benign,409,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,source_val,attack,attack,141,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,target_test,benign,benign,48623,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,target_test,benign,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,target_test,attack,benign,18568,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,1,direct matched core40 binary transfer,target_test,attack,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_test,benign,benign,4733,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_test,benign,attack,120,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_test,attack,benign,433,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_test,attack,attack,116,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_val,benign,benign,4205,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_val,benign,attack,147,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_val,attack,benign,421,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,source_val,attack,attack,129,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,target_test,benign,benign,48623,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,target_test,benign,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,target_test,attack,benign,18568,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+CICIDS,ToN-IoT,session,2,direct matched core40 binary transfer,target_test,attack,attack,0,NF-CICIDS2018-v3,NF-ToN-IoT-v3,1
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_test,benign,benign,46751,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_test,benign,attack,1872,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_test,attack,benign,436,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_test,attack,attack,18132,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_val,benign,benign,47129,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_val,benign,attack,1907,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_val,attack,benign,337,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,source_val,attack,attack,18163,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,target_test,benign,benign,4840,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,target_test,benign,attack,13,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,target_test,attack,benign,546,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,0,direct matched core40 binary transfer,target_test,attack,attack,3,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_test,benign,benign,46696,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_test,benign,attack,1927,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_test,attack,benign,407,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_test,attack,attack,18161,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_val,benign,benign,47095,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_val,benign,attack,1941,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_val,attack,benign,308,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,source_val,attack,attack,18192,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,target_test,benign,benign,4842,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,target_test,benign,attack,11,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,target_test,attack,benign,544,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,1,direct matched core40 binary transfer,target_test,attack,attack,5,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_test,benign,benign,46730,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_test,benign,attack,1893,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_test,attack,benign,428,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_test,attack,attack,18140,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_val,benign,benign,47156,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_val,benign,attack,1880,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_val,attack,benign,350,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,source_val,attack,attack,18150,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,target_test,benign,benign,4838,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,target_test,benign,attack,15,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,target_test,attack,benign,544,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,sliding,2,direct matched core40 binary transfer,target_test,attack,attack,5,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_test,benign,benign,46695,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_test,benign,attack,1928,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_test,attack,benign,427,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_test,attack,attack,18141,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_val,benign,benign,47050,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_val,benign,attack,1986,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_val,attack,benign,270,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,source_val,attack,attack,18230,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,target_test,benign,benign,4804,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,target_test,benign,attack,49,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,target_test,attack,benign,528,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,0,direct matched core40 binary transfer,target_test,attack,attack,21,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_test,benign,benign,46678,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_test,benign,attack,1945,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_test,attack,benign,413,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_test,attack,attack,18155,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_val,benign,benign,47074,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_val,benign,attack,1962,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_val,attack,benign,257,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,source_val,attack,attack,18243,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,target_test,benign,benign,4839,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,target_test,benign,attack,14,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,target_test,attack,benign,544,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,1,direct matched core40 binary transfer,target_test,attack,attack,5,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_test,benign,benign,46692,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_test,benign,attack,1931,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_test,attack,benign,410,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_test,attack,attack,18158,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_val,benign,benign,47061,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_val,benign,attack,1975,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_val,attack,benign,265,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,source_val,attack,attack,18235,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,target_test,benign,benign,4746,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,target_test,benign,attack,107,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,target_test,attack,benign,506,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+ToN-IoT,CICIDS,session,2,direct matched core40 binary transfer,target_test,attack,attack,43,NF-ToN-IoT-v3,NF-CICIDS2018-v3,4
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_test,benign,benign,4820,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_test,benign,attack,33,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_test,attack,benign,529,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_test,attack,attack,20,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_val,benign,benign,4317,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_val,benign,attack,35,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_val,attack,benign,517,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,source_val,attack,attack,33,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,target_test,benign,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,target_test,benign,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,target_test,attack,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,0,overlap_aware_secondary,target_test,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_test,benign,benign,4829,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_test,benign,attack,24,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_test,attack,benign,531,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_test,attack,attack,18,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_val,benign,benign,4322,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_val,benign,attack,30,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_val,attack,benign,534,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,source_val,attack,attack,16,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,target_test,benign,benign,19991,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,target_test,benign,attack,9,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,target_test,attack,benign,19999,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,1,overlap_aware_secondary,target_test,attack,attack,1,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_test,benign,benign,4853,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_test,benign,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_test,attack,benign,549,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_test,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_val,benign,benign,4352,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_val,benign,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_val,attack,benign,550,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,source_val,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,target_test,benign,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,target_test,benign,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,target_test,attack,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,session,2,overlap_aware_secondary,target_test,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_test,benign,benign,4804,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_test,benign,attack,49,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_test,attack,benign,515,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_test,attack,attack,34,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_val,benign,benign,4310,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_val,benign,attack,42,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_val,attack,benign,510,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,source_val,attack,attack,40,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,target_test,benign,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,target_test,benign,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,target_test,attack,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,0,overlap_aware_secondary,target_test,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_test,benign,benign,4801,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_test,benign,attack,52,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_test,attack,benign,504,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_test,attack,attack,45,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_val,benign,benign,4295,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_val,benign,attack,57,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_val,attack,benign,516,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,source_val,attack,attack,34,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,target_test,benign,benign,19996,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,target_test,benign,attack,4,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,target_test,attack,benign,19999,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,1,overlap_aware_secondary,target_test,attack,attack,1,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_test,benign,benign,4852,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_test,benign,attack,1,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_test,attack,benign,549,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_test,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_val,benign,benign,4351,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_val,benign,attack,1,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_val,attack,benign,548,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,source_val,attack,attack,2,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,target_test,benign,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,target_test,benign,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,target_test,attack,benign,20000,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+CICIDS,MQCIDS,sliding,2,overlap_aware_secondary,target_test,attack,attack,0,NF-CICIDS2018-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,2
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_test,benign,benign,19929,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_test,benign,attack,71,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_test,attack,benign,258,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_test,attack,attack,19742,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_val,benign,benign,19933,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_val,benign,attack,67,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_val,attack,benign,264,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,source_val,attack,attack,19736,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,target_test,benign,benign,2896,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,target_test,benign,attack,1957,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,target_test,attack,benign,549,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,0,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_test,benign,benign,19932,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_test,benign,attack,68,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_test,attack,benign,270,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_test,attack,attack,19730,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_val,benign,benign,19938,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_val,benign,attack,62,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_val,attack,benign,275,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,source_val,attack,attack,19725,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,target_test,benign,benign,3118,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,target_test,benign,attack,1735,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,target_test,attack,benign,549,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,1,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_test,benign,benign,19936,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_test,benign,attack,64,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_test,attack,benign,267,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_test,attack,attack,19733,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_val,benign,benign,19932,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_val,benign,attack,68,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_val,attack,benign,276,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,source_val,attack,attack,19724,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,target_test,benign,benign,2902,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,target_test,benign,attack,1951,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,target_test,attack,benign,549,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,session,2,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_test,benign,benign,19750,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_test,benign,attack,250,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_test,attack,benign,346,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_test,attack,attack,19654,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_val,benign,benign,19746,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_val,benign,attack,254,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_val,attack,benign,351,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,source_val,attack,attack,19649,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,target_test,benign,benign,3417,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,target_test,benign,attack,1436,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,target_test,attack,benign,549,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,0,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_test,benign,benign,19738,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_test,benign,attack,262,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_test,attack,benign,350,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_test,attack,attack,19650,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_val,benign,benign,19744,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_val,benign,attack,256,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_val,attack,benign,370,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,source_val,attack,attack,19630,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,target_test,benign,benign,3443,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,target_test,benign,attack,1410,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,target_test,attack,benign,549,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,1,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_test,benign,benign,19687,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_test,benign,attack,313,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_test,attack,benign,309,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_test,attack,attack,19691,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_val,benign,benign,19688,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_val,benign,attack,312,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_val,attack,benign,313,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,source_val,attack,attack,19687,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,target_test,benign,benign,3363,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,target_test,benign,attack,1490,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,target_test,attack,benign,549,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,CICIDS,sliding,2,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-CICIDS2018-v3,6
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_test,benign,benign,19929,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_test,benign,attack,71,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_test,attack,benign,258,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_test,attack,attack,19742,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_val,benign,benign,19933,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_val,benign,attack,67,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_val,attack,benign,264,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,source_val,attack,attack,19736,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,target_test,benign,benign,22982,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,target_test,benign,attack,2724,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,target_test,attack,benign,575,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,0,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_test,benign,benign,19932,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_test,benign,attack,68,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_test,attack,benign,270,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_test,attack,attack,19730,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_val,benign,benign,19938,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_val,benign,attack,62,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_val,attack,benign,275,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,source_val,attack,attack,19725,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,target_test,benign,benign,25144,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,target_test,benign,attack,562,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,target_test,attack,benign,575,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,1,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_test,benign,benign,19936,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_test,benign,attack,64,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_test,attack,benign,267,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_test,attack,attack,19733,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_val,benign,benign,19932,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_val,benign,attack,68,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_val,attack,benign,276,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,source_val,attack,attack,19724,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,target_test,benign,benign,25293,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,target_test,benign,attack,413,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,target_test,attack,benign,575,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,session,2,overlap_aware_secondary,target_test,attack,attack,0,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_test,benign,benign,19750,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_test,benign,attack,250,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_test,attack,benign,346,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_test,attack,attack,19654,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_val,benign,benign,19746,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_val,benign,attack,254,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_val,attack,benign,351,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,source_val,attack,attack,19649,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,target_test,benign,benign,23357,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,target_test,benign,attack,2349,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,target_test,attack,benign,566,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,0,overlap_aware_secondary,target_test,attack,attack,9,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_test,benign,benign,19738,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_test,benign,attack,262,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_test,attack,benign,350,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_test,attack,attack,19650,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_val,benign,benign,19744,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_val,benign,attack,256,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_val,attack,benign,370,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,source_val,attack,attack,19630,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,target_test,benign,benign,24558,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,target_test,benign,attack,1148,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,target_test,attack,benign,570,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,1,overlap_aware_secondary,target_test,attack,attack,5,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_test,benign,benign,19687,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_test,benign,attack,313,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_test,attack,benign,309,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_test,attack,attack,19691,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_val,benign,benign,19688,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_val,benign,attack,312,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_val,attack,benign,313,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,source_val,attack,attack,19687,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,target_test,benign,benign,24007,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,target_test,benign,attack,1699,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,target_test,attack,benign,574,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+MQCIDS,UNSW,sliding,2,overlap_aware_secondary,target_test,attack,attack,1,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,NF-UNSW-NB15-v3,5
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_test,benign,benign,25701,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_test,benign,attack,5,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_test,attack,benign,7,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_test,attack,attack,568,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_val,benign,benign,25564,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_val,benign,attack,4,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_val,attack,benign,8,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,source_val,attack,attack,468,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,target_test,benign,benign,4891,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,target_test,benign,attack,15109,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,target_test,attack,benign,7453,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,0,overlap_aware_secondary,target_test,attack,attack,12547,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_test,benign,benign,25703,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_test,benign,attack,3,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_test,attack,benign,5,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_test,attack,attack,570,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_val,benign,benign,25566,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_val,benign,attack,2,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_val,attack,benign,8,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,source_val,attack,attack,468,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,target_test,benign,benign,2878,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,target_test,benign,attack,17122,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,target_test,attack,benign,239,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,1,overlap_aware_secondary,target_test,attack,attack,19761,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_test,benign,benign,25704,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_test,benign,attack,2,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_test,attack,benign,5,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_test,attack,attack,570,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_val,benign,benign,25567,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_val,benign,attack,1,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_val,attack,benign,8,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,source_val,attack,attack,468,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,target_test,benign,benign,5435,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,target_test,benign,attack,14565,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,target_test,attack,benign,7492,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,session,2,overlap_aware_secondary,target_test,attack,attack,12508,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_test,benign,benign,25703,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_test,benign,attack,3,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_test,attack,benign,10,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_test,attack,attack,565,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_val,benign,benign,25565,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_val,benign,attack,3,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_val,attack,benign,10,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,source_val,attack,attack,466,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,target_test,benign,benign,1763,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,target_test,benign,attack,18237,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,target_test,attack,benign,7357,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,0,overlap_aware_secondary,target_test,attack,attack,12643,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_test,benign,benign,25703,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_test,benign,attack,3,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_test,attack,benign,6,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_test,attack,attack,569,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_val,benign,benign,25566,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_val,benign,attack,2,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_val,attack,benign,8,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,source_val,attack,attack,468,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,target_test,benign,benign,3959,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,target_test,benign,attack,16041,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,target_test,attack,benign,497,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,1,overlap_aware_secondary,target_test,attack,attack,19503,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_test,benign,benign,25702,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_test,benign,attack,4,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_test,attack,benign,5,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_test,attack,attack,570,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_val,benign,benign,25565,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_val,benign,attack,3,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_val,attack,benign,8,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,source_val,attack,attack,468,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,target_test,benign,benign,2410,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,target_test,benign,attack,17590,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,target_test,attack,benign,7607,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3
+UNSW,MQCIDS,sliding,2,overlap_aware_secondary,target_test,attack,attack,12393,NF-UNSW-NB15-v3,MQCIDS-hybrid adaptive gap300 binary-balanced anchor cohort,3

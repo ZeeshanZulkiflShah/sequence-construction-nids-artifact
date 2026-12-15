@@ -1,0 +1,63 @@
+\begin{table}[!ht]
+\centering
+\scriptsize
+\caption{Structural preservation under matched window length and stride $(k=32,s=16)$. Retention is the fraction of eligible within-session pairs retained together. Source membership is defined in $\S$\ref{sec:experimental_setup}.}
+\label{tab:session_temporalization}
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{2}{c}{Retention $\uparrow$} &
+  \multicolumn{2}{c}{Fragmentation $\downarrow$} &
+  \multicolumn{2}{c}{Purity $\uparrow$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Source & Sliding & Session & Sliding & Session & Sliding & Session \\
+\midrule
+UNSW   & 0.114 & \textbf{0.756} & 0.886 & \textbf{0.244} & 0.286 & \textbf{1.000} \\
+CICIDS & 0.027 & \textbf{0.742} & 0.973 & \textbf{0.258} & 0.049 & \textbf{1.000} \\
+\deceptionsource{} & 0.148 & \textbf{0.757} & 0.852 & \textbf{0.243} & 0.236 & \textbf{1.000} \\
+\midrule
+Avg.   & 0.096 & \textbf{0.752} & 0.904 & \textbf{0.248} & 0.190 & \textbf{1.000} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Sensitivity to window length and stride. Retention measures eligible within-group pairs; coverage gives the fraction of records in groups long enough to emit a full window.}
+\label{tab:window_sensitivity}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& & \multicolumn{2}{c}{Retention} & \makecell{Coverage\\(\%)} \\
+\cmidrule(lr){3-4}
+Source & $(k,s)$ & Sliding & Session & \\
+\midrule
+UNSW & $(8,4)$ & 0.187 & 0.785 & 99.44 \\
+ & $(16,8)$ & 0.145 & 0.765 & 98.95 \\
+ & $(32,16)$ & 0.114 & 0.756 & 97.59 \\
+CICIDS & $(8,4)$ & 0.031 & 0.780 & 0.36 \\
+ & $(16,8)$ & 0.027 & 0.756 & 0.33 \\
+ & $(32,16)$ & 0.027 & 0.742 & 0.31 \\
+MQCIDS & $(8,4)$ & 0.175 & 0.785 & 65.28 \\
+ & $(16,8)$ & 0.160 & 0.766 & 64.33 \\
+ & $(32,16)$ & 0.148 & 0.757 & 63.78 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{CPU window construction on pooled MQCIDS test-stream populations at $(k,s)=(32,16)$. Times are medians over seven repetitions. Window reduction is relative to Sliding on the same rows.}
+\label{tab:construction_times}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrc@{}}
+\toprule
+Population & Input flows & \makecell{Sliding\\time (s)} & \makecell{Session\\time (s)} & \makecell{Fewer\\windows} \\
+\midrule
+Main stream & 3,164,825 & 1.381 & 2.992 & 50.47\% \\
+Complete sessions & 2,745,551 & 1.150 & 2.681 & 58.12\% \\
+\bottomrule
+\end{tabular}
+\end{table}
